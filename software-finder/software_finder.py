@@ -1,6 +1,6 @@
 #Software Finder - Austin Parker - python that was converted and augmented from bash of Dhruv Majumdar by Austin Parker
 #aparker@packet415.com
-#dhruv@fleetdm.com
+#karmine@tutanota.com
 #!/usr/bin/env python3
 """
 Fleet Software Finder
